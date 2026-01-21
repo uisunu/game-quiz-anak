@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Challenge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- HOME -->
+    <section id="screen-home" class="card">
+      <h1>Quiz Challenge</h1>
+      <p>Pilih pelajaran, lalu mulai. Target: bintang 3!</p>
+
+      <label class="label">Mata Pelajaran</label>
+      <select id="subject">
+        <option value="mat">Matematika</option>
+        <option value="indo">Bahasa Indonesia</option>
+        <option value="ipas">IPAS</option>
+        <option value="pai">PAI</option>
+      </select>
+
+      <label class="label">Jumlah Soal</label>
+      <select id="count">
+        <option value="10">10</option>
+        <option value="15">15</option>
+        <option value="20">20</option>
+      </select>
+
+      <label class="label">Waktu (detik)</label>
+      <select id="time">
+        <option value="60">60</option>
+        <option value="90">90</option>
+        <option value="120">120</option>
+      </select>
+
+      <button id="btnStart" class="btn">Mulai</button>
+    </section>
+
+    <!-- GAME -->
+    <section id="screen-game" class="card hidden">
+      <div class="topbar">
+        <div>Soal: <span id="qIndex">1</span>/<span id="qTotal">10</span></div>
+        <div>Skor: <span id="score">0</span></div>
+        <div>⏱ <span id="timer">60</span>s</div>
+      </div>
+
+      <h2 id="question" class="question">Pertanyaan…</h2>
+
+      <div id="choices" class="choices"></div>
+
+      <div id="feedback" class="feedback"></div>
+
+      <button id="btnNext" class="btn secondary hidden">Soal berikutnya</button>
+    </section>
+
+    <!-- RESULT -->
+    <section id="screen-result" class="card hidden">
+      <h2>Hasil</h2>
+      <p>Skor akhir: <b><span id="finalScore">0</span></b></p>
+      <p>Benar: <b><span id="correct">0</span></b> | Salah: <b><span id="wrong">0</span></b></p>
+      <p>Bintang: <b><span id="stars">⭐</span></b></p>
+
+      <button id="btnRestart" class="btn">Main lagi</button>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
